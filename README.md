@@ -23,3 +23,13 @@ Claude will automatically use this skill to guide the task.
 - Python 3.10+
 - Bit Browser (with remote debug enabled)
 - DeepSeek API key
+
+<!-- felix-ai-shop:start -->
+
+---
+
+### 🛒 Felix AI 工具小铺
+
+各种低价 AI 工具，稳定直供 → **[felixaitools.shop/](https://felixaitools.shop/)**
+
+<!-- felix-ai-shop:end -->
